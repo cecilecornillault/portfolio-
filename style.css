@@ -1,0 +1,85 @@
+/*
+Reglages visuels du site :
+- Police principale : --police-principale
+- Couleur du texte : --couleur-texte
+- Couleur secondaire : --couleur-secondaire
+- Couleur des fonds : --fond-page, --fond-clair
+- Couleur des contours : --couleur-contour
+- Arrondi des coins : --arrondi
+- Epaisseur des contours : --epaisseur-contour
+- Espacements : --espace-section, --espace-bloc, --espace-petit
+- Taille des images principales : --hauteur-hero, --hauteur-vignette, --hauteur-galerie
+*/
+:root {
+  --police-principale: "Helvetica Neue", Arial, sans-serif;
+  --couleur-texte: #222222;
+  --couleur-secondaire: #6f6f6f;
+  --fond-page: #ffffff;
+  --fond-clair: #f6f4f0;
+  --couleur-contour: #dedbd4;
+  --arrondi: 0.25rem;
+  --epaisseur-contour: 1px;
+  --espace-section: 4rem;
+  --espace-bloc: 1.5rem;
+  --espace-petit: 0.75rem;
+  --hauteur-hero: 70vh;
+  --hauteur-vignette: 18rem;
+  --hauteur-galerie: 26rem;
+}
+
+body {
+  font-family: var(--police-principale);
+  color: var(--couleur-texte);
+  background: var(--fond-page);
+}
+
+a {
+  color: var(--couleur-texte);
+}
+
+.site-section {
+  padding-block: var(--espace-section);
+}
+
+.section-claire {
+  background: var(--fond-clair);
+}
+
+.texte-secondaire {
+  color: var(--couleur-secondaire);
+}
+
+.image-hero {
+  width: 100%;
+  height: var(--hauteur-hero);
+  object-fit: cover;
+}
+
+.image-vignette {
+  width: 100%;
+  height: var(--hauteur-vignette);
+  object-fit: cover;
+}
+
+.image-galerie {
+  width: 100%;
+  height: var(--hauteur-galerie);
+  object-fit: cover;
+}
+
+.bloc-contour {
+  border: var(--epaisseur-contour) solid var(--couleur-contour);
+  border-radius: var(--arrondi);
+}
+
+.carte-projet {
+  overflow: hidden;
+}
+
+.espacement-bloc {
+  margin-bottom: var(--espace-bloc);
+}
+
+.espacement-petit {
+  margin-bottom: var(--espace-petit);
+}
